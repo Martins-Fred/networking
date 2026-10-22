@@ -29,3 +29,27 @@ Total: 5/6 (83%)
 
 ### Next
 Continue to the next network+ class video.
+## Day 2 — Completed
+
+### Video
+- 1.1 — The OSI Model
+
+### Topics Learned
+- Seven layers of the OSI model
+- MAC addresses and IP addresses
+- Routers and switches
+- TCP and UDP
+- Network troubleshooting
+
+### Practical Lab
+- Command: ping 1.1.1.1
+- Packets sent: 4
+- Packets received: 4
+- Packet loss: 0%
+- Average latency: 6ms
+
+### Discussion Score
+7.5/14 (54%)
+
+### Next
+Continue with the next Professor Messer Network+ video.
