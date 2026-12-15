@@ -1,2 +1,3 @@
 # networking
-IT networks and practical labs.
+
+I'm learning IT networks through practical labs.
